@@ -1,0 +1,1 @@
+print("Solomiia Boiko, IPZ-2026")
